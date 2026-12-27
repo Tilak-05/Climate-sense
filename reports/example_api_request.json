@@ -1,0 +1,559 @@
+{
+  "history": [
+    {
+      "timestamp": "2026-12-02 22:00:00+05:30",
+      "indoor_temperature": 22.6,
+      "indoor_humidity": 47.7,
+      "outdoor_temperature": 21.6,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:03:00+05:30",
+      "indoor_temperature": 22.8,
+      "indoor_humidity": 47.4,
+      "outdoor_temperature": 21.6,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:06:00+05:30",
+      "indoor_temperature": 22.8,
+      "indoor_humidity": 46.9,
+      "outdoor_temperature": 21.59,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:09:00+05:30",
+      "indoor_temperature": 22.8,
+      "indoor_humidity": 48.5,
+      "outdoor_temperature": 21.58,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:12:00+05:30",
+      "indoor_temperature": 22.8,
+      "indoor_humidity": 49.0,
+      "outdoor_temperature": 21.58,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:15:00+05:30",
+      "indoor_temperature": 22.7,
+      "indoor_humidity": 48.6,
+      "outdoor_temperature": 21.58,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:18:00+05:30",
+      "indoor_temperature": 22.7,
+      "indoor_humidity": 47.7,
+      "outdoor_temperature": 21.57,
+      "motion": true,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:21:00+05:30",
+      "indoor_temperature": 22.7,
+      "indoor_humidity": 48.5,
+      "outdoor_temperature": 21.56,
+      "motion": true,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:24:00+05:30",
+      "indoor_temperature": 22.9,
+      "indoor_humidity": 48.3,
+      "outdoor_temperature": 21.56,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:27:00+05:30",
+      "indoor_temperature": 22.9,
+      "indoor_humidity": 48.6,
+      "outdoor_temperature": 21.56,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:30:00+05:30",
+      "indoor_temperature": 22.5,
+      "indoor_humidity": 49.2,
+      "outdoor_temperature": 21.55,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:33:00+05:30",
+      "indoor_temperature": null,
+      "indoor_humidity": null,
+      "outdoor_temperature": 21.54,
+      "motion": true,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:36:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 49.0,
+      "outdoor_temperature": 21.54,
+      "motion": true,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:39:00+05:30",
+      "indoor_temperature": 22.7,
+      "indoor_humidity": 49.7,
+      "outdoor_temperature": 21.54,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:42:00+05:30",
+      "indoor_temperature": 22.7,
+      "indoor_humidity": 48.8,
+      "outdoor_temperature": 21.53,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:45:00+05:30",
+      "indoor_temperature": 22.7,
+      "indoor_humidity": 48.9,
+      "outdoor_temperature": 21.52,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:48:00+05:30",
+      "indoor_temperature": 22.5,
+      "indoor_humidity": 49.8,
+      "outdoor_temperature": 21.52,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:51:00+05:30",
+      "indoor_temperature": 22.6,
+      "indoor_humidity": 49.0,
+      "outdoor_temperature": 21.52,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:54:00+05:30",
+      "indoor_temperature": 22.5,
+      "indoor_humidity": 49.7,
+      "outdoor_temperature": 21.51,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 22:57:00+05:30",
+      "indoor_temperature": 22.5,
+      "indoor_humidity": 49.3,
+      "outdoor_temperature": 21.5,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:00:00+05:30",
+      "indoor_temperature": 22.5,
+      "indoor_humidity": 49.2,
+      "outdoor_temperature": 21.5,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:03:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 50.4,
+      "outdoor_temperature": 21.46,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:06:00+05:30",
+      "indoor_temperature": 22.2,
+      "indoor_humidity": 51.6,
+      "outdoor_temperature": 21.43,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:09:00+05:30",
+      "indoor_temperature": 22.6,
+      "indoor_humidity": 51.1,
+      "outdoor_temperature": 21.4,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:12:00+05:30",
+      "indoor_temperature": 22.6,
+      "indoor_humidity": 50.6,
+      "outdoor_temperature": 21.36,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:15:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 50.8,
+      "outdoor_temperature": 21.32,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:18:00+05:30",
+      "indoor_temperature": 22.3,
+      "indoor_humidity": 50.3,
+      "outdoor_temperature": 21.29,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:21:00+05:30",
+      "indoor_temperature": 22.5,
+      "indoor_humidity": 51.6,
+      "outdoor_temperature": 21.26,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:24:00+05:30",
+      "indoor_temperature": 22.3,
+      "indoor_humidity": 50.5,
+      "outdoor_temperature": 21.22,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:27:00+05:30",
+      "indoor_temperature": 22.2,
+      "indoor_humidity": 52.4,
+      "outdoor_temperature": 21.18,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:30:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 51.5,
+      "outdoor_temperature": 21.15,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:33:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 51.3,
+      "outdoor_temperature": 21.12,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:36:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 52.7,
+      "outdoor_temperature": 21.08,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:39:00+05:30",
+      "indoor_temperature": 22.3,
+      "indoor_humidity": 52.5,
+      "outdoor_temperature": 21.04,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:42:00+05:30",
+      "indoor_temperature": 22.2,
+      "indoor_humidity": 51.9,
+      "outdoor_temperature": 21.01,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:45:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 52.9,
+      "outdoor_temperature": 20.98,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:48:00+05:30",
+      "indoor_temperature": 22.4,
+      "indoor_humidity": 52.7,
+      "outdoor_temperature": 20.94,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:51:00+05:30",
+      "indoor_temperature": 22.2,
+      "indoor_humidity": 52.1,
+      "outdoor_temperature": 20.9,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:54:00+05:30",
+      "indoor_temperature": 22.1,
+      "indoor_humidity": 52.3,
+      "outdoor_temperature": 20.87,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-02 23:57:00+05:30",
+      "indoor_temperature": 22.0,
+      "indoor_humidity": 52.8,
+      "outdoor_temperature": 20.84,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:00:00+05:30",
+      "indoor_temperature": 22.1,
+      "indoor_humidity": 52.9,
+      "outdoor_temperature": 20.8,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:03:00+05:30",
+      "indoor_temperature": 22.1,
+      "indoor_humidity": 52.2,
+      "outdoor_temperature": 20.76,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:06:00+05:30",
+      "indoor_temperature": 22.0,
+      "indoor_humidity": 52.2,
+      "outdoor_temperature": 20.73,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:09:00+05:30",
+      "indoor_temperature": 22.2,
+      "indoor_humidity": 52.6,
+      "outdoor_temperature": 20.7,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:12:00+05:30",
+      "indoor_temperature": 22.1,
+      "indoor_humidity": 53.5,
+      "outdoor_temperature": 20.66,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:15:00+05:30",
+      "indoor_temperature": 21.7,
+      "indoor_humidity": 52.6,
+      "outdoor_temperature": 20.62,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:18:00+05:30",
+      "indoor_temperature": 21.8,
+      "indoor_humidity": 53.4,
+      "outdoor_temperature": 20.59,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:21:00+05:30",
+      "indoor_temperature": 22.1,
+      "indoor_humidity": 53.0,
+      "outdoor_temperature": 20.56,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:24:00+05:30",
+      "indoor_temperature": 21.8,
+      "indoor_humidity": 52.3,
+      "outdoor_temperature": 20.52,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:27:00+05:30",
+      "indoor_temperature": 22.0,
+      "indoor_humidity": 53.3,
+      "outdoor_temperature": 20.48,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:30:00+05:30",
+      "indoor_temperature": 21.7,
+      "indoor_humidity": 52.9,
+      "outdoor_temperature": 20.45,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:33:00+05:30",
+      "indoor_temperature": 21.9,
+      "indoor_humidity": 53.7,
+      "outdoor_temperature": 20.42,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:36:00+05:30",
+      "indoor_temperature": 22.0,
+      "indoor_humidity": 54.4,
+      "outdoor_temperature": 20.38,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:39:00+05:30",
+      "indoor_temperature": 22.1,
+      "indoor_humidity": 54.2,
+      "outdoor_temperature": 20.35,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:42:00+05:30",
+      "indoor_temperature": 21.8,
+      "indoor_humidity": 53.9,
+      "outdoor_temperature": 20.31,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:45:00+05:30",
+      "indoor_temperature": 21.7,
+      "indoor_humidity": 54.3,
+      "outdoor_temperature": 20.28,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:48:00+05:30",
+      "indoor_temperature": 21.7,
+      "indoor_humidity": 54.9,
+      "outdoor_temperature": 20.24,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:51:00+05:30",
+      "indoor_temperature": 21.8,
+      "indoor_humidity": 53.9,
+      "outdoor_temperature": 20.21,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:54:00+05:30",
+      "indoor_temperature": 21.9,
+      "indoor_humidity": 54.6,
+      "outdoor_temperature": 20.17,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 00:57:00+05:30",
+      "indoor_temperature": 21.9,
+      "indoor_humidity": 54.0,
+      "outdoor_temperature": 20.14,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    },
+    {
+      "timestamp": "2026-12-03 01:00:00+05:30",
+      "indoor_temperature": 21.8,
+      "indoor_humidity": 53.2,
+      "outdoor_temperature": 20.1,
+      "motion": false,
+      "ac_power": false,
+      "ac_temperature": 18.0
+    }
+  ],
+  "schedule": {
+    "lecture_scheduled": false,
+    "minutes_to_next_lecture": 480,
+    "is_holiday": false
+  },
+  "explain": true
+}

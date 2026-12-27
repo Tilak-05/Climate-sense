@@ -1,0 +1,51 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+test_bad_inputs (test_control.ControllerTests.test_bad_inputs) ... ok
+test_comfort_setpoint (test_control.ControllerTests.test_comfort_setpoint) ... ok
+test_hot_imminent_class (test_control.ControllerTests.test_hot_imminent_class) ... ok
+test_manual_guard_and_recent_transition (test_control.ControllerTests.test_manual_guard_and_recent_transition) ... ok
+test_minimum_dwell_after_gap (test_control.ControllerTests.test_minimum_dwell_after_gap) ... ok
+test_no_demand_or_later_start (test_control.ControllerTests.test_no_demand_or_later_start) ... ok
+test_read_only_api_demo_and_stale (test_control.ControllerTests.test_read_only_api_demo_and_stale) ... ok
+test_timetable_boundaries (test_control.ControllerTests.test_timetable_boundaries) ... ok
+test_vacancy_and_schedule_required_for_off (test_control.ControllerTests.test_vacancy_and_schedule_required_for_off) ... ok
+test_backend_end_to_end_mock (test_hardware.HardwareTests.test_backend_end_to_end_mock) ... /workspace/scratch/269f411ae7fe/deliver/smart_backend/main.py:493: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("startup")
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/applications.py:4681: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  return self.router.on_event(event_type)  # ty: ignore[deprecated]
+/workspace/scratch/269f411ae7fe/deliver/smart_backend/main.py:505: DeprecationWarning: 
+        on_event is deprecated, use lifespan event handlers instead.
+
+        Read more about it in the
+        [FastAPI docs for Lifespan Events](https://fastapi.tiangolo.com/advanced/events/).
+        
+  @app.on_event("shutdown")
+ok
+test_contract (test_hardware.HardwareTests.test_contract) ... ok
+test_unknown_state_is_not_imputed_as_off (test_hardware.HardwareTests.test_unknown_state_is_not_imputed_as_off) ... ok
+test_database_and_api (test_pipeline.PipelineTests.test_database_and_api) ... ok
+test_inference_and_attribution (test_pipeline.PipelineTests.test_inference_and_attribution) ... ok
+test_leakage_and_boundaries (test_pipeline.PipelineTests.test_leakage_and_boundaries) ... ok
+test_live_offline_feature_parity (test_pipeline.PipelineTests.test_live_offline_feature_parity) ... ok
+test_model_ready_is_finite (test_pipeline.PipelineTests.test_model_ready_is_finite) ... ok
+
+----------------------------------------------------------------------
+Ran 17 tests in 5.097s
+
+OK
+[DB] Database initialized successfully
+[MQTT] Message received: smartroom/room_01/ack
+[MQTT] Acknowledgement stored: True
+[MQTT] Message received: smartroom/room_01/ack
+[MQTT] Acknowledgement stored: False
+[DB] Database initialized successfully

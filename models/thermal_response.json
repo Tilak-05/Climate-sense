@@ -1,0 +1,33 @@
+{
+  "coefficients": {
+    "bias_c_per_min": -0.004816369428447545,
+    "exchange_per_min": 0.004835265456560883,
+    "daylight_gain_c_per_min": 0.04188420156144111,
+    "occupancy_proxy_gain_c_per_min": 0.012578150100614648,
+    "cooling_per_min_per_c": 0.024485487654424806
+  },
+  "fit_interval_min": 15,
+  "training_source": "synthetic_train_only",
+  "evaluation": {
+    "train": {
+      "windows": 1833,
+      "mae_c": 0.16450566809366077,
+      "persistence_mae_c": 0.29247135842880534,
+      "rmse_c": 0.21109778671196588
+    },
+    "validation": {
+      "windows": 498,
+      "mae_c": 0.163252495538565,
+      "persistence_mae_c": 0.3200803212851405,
+      "rmse_c": 0.21163141520888012
+    },
+    "test": {
+      "windows": 502,
+      "mae_c": 0.1697825347016792,
+      "persistence_mae_c": 0.31912350597609573,
+      "rmse_c": 0.2165887783199261
+    }
+  },
+  "status": "experimental_not_calibrated_on_real_room",
+  "limitations": "Observed stable-control healthy synthetic windows only; no causal identification, no real HVAC calibration. Archive temperature lagged one hour."
+}

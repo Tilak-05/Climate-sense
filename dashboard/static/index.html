@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1b2726">
+<title>ClimateSense — Smart Room</title>
+<link rel="stylesheet" href="./styles.css?v=3">
+<script src="./app.js?v=3" defer></script>
+</head>
+<body>
+<div class="background" aria-hidden="true"></div>
+<main class="shell">
+<header class="header">
+  <a class="brand" href="./" aria-label="ClimateSense home"><span class="brandmark">✳</span> Climate<span>Sense</span></a>
+  <nav class="navigation" aria-label="Dashboard">
+    <button class="nav active" data-page="overview" aria-current="page">Overview</button>
+    <button class="nav" data-page="automation">Automation</button>
+    <button class="nav" data-page="history">History</button>
+    <button class="nav" data-page="alerts">Alerts <span id="alert-count" class="count" hidden>0</span></button>
+  </nav>
+  <div class="clock"><strong id="clock">--:--</strong><span id="date">Baramati · IST</span></div>
+</header>
+<div class="toolbar">
+  <div><div class="eyebrow">VPKBIET · Smart classroom</div><h1>Room 01 <span class="room-dot"></span></h1></div>
+  <div class="modebox"><div class="mode-switch" aria-label="Data source"><button data-mode="live" class="selected" aria-pressed="true">Live room</button><button data-mode="demo" aria-pressed="false">Demo</button></div><span class="pill" id="source-status">Connecting…</span></div>
+</div>
+<div id="notice" class="notice" role="status">Connecting to ClimateSense…</div>
+<section id="overview" class="page">
+<div class="overview-grid">
+  <article class="card hero">
+    <div class="hero-image"></div><div class="hero-content">
+      <div class="card-head"><div><div class="eyebrow">Indoor environment</div><h2>Classroom comfort</h2></div><span class="pill" id="sensor-badge">Waiting</span></div>
+      <div class="temperature"><span id="indoor">—</span><span class="degree">°C</span></div>
+      <div class="hero-status"><span id="comfort-status">Waiting for readings</span><span id="sample-time">—</span></div>
+      <div class="stats">
+        <div><span class="stat-icon">◉</span><span>Humidity</span><strong id="humidity">—</strong></div>
+        <div><span class="stat-icon">☀</span><span>Outdoor</span><strong id="outdoor">—</strong></div>
+        <div><span class="stat-icon">◌</span><span>PIR activity</span><strong id="motion">—</strong></div>
+      </div>
+    </div>
+  </article>
+  <article class="card controller">
+    <div class="card-head"><div><div class="eyebrow">Daikin · IR control</div><h2>Air conditioner</h2></div><span class="pill" id="actual-power">Unknown</span></div>
+    <div class="dial-wrap"><canvas id="dial" width="280" height="222" role="img" aria-label="Draft temperature dial"></canvas><div class="dial-text"><span>SET TEMPERATURE</span><div><strong id="draft-temp">24</strong><sup>°C</sup></div><span id="draft-power-label">Draft · OFF</span></div></div>
+    <div class="controls"><button aria-label="Decrease set temperature" id="minus" class="round">−</button><button type="button" id="power-switch" role="switch" aria-checked="false" class="power"><span class="knob"></span><span id="power-switch-text">Power off</span></button><button aria-label="Increase set temperature" id="plus" class="round">+</button></div>
+    <p class="muted center" id="tracked-state">Reported state: unknown</p>
+    <button id="apply" class="primary" disabled>Apply AC settings</button>
+    <p class="micro center" id="command-status" role="status">Manual approval required.</p>
+  </article>
+  <article class="card forecast">
+    <div class="card-head"><div><div class="eyebrow">Predictive intelligence</div><h2>Temperature trend</h2></div><select id="chart-type" aria-label="Chart series"><option value="indoor">Indoor + forecast</option><option value="outdoor">Outdoor history</option><option value="scenario">Cooling scenarios</option></select></div>
+    <div class="prediction"><strong id="prediction">—</strong><span id="prediction-label">60-minute forecast</span></div>
+    <div class="chart-area"><canvas id="chart" role="img" aria-label="Temperature chart"></canvas><p id="chart-empty" class="chart-empty" hidden>Waiting for readings</p></div>
+    <div class="legend" id="chart-legend"><i></i> Recorded readings</div>
+    <p id="chart-note" class="micro">The model predicts one future temperature under historical AC behavior.</p>
+  </article>
+  <article class="card decision">
+    <div class="card-head"><div><div class="eyebrow">Advisory · Explainable AI</div><h2>Climate intelligence</h2></div><span class="ai-mark">✦</span></div>
+    <div class="decision-highlight"><span class="pill" id="action">Waiting for data</span><p id="reason">Fresh sensor history is needed to calculate a recommendation.</p></div>
+    <div class="next-class"><div class="class-icon">▦</div><div><span>Upcoming lecture</span><strong id="lecture">Not configured</strong></div><div class="class-right" id="comfort-target">24°C target</div></div>
+    <p class="muted" id="precondition"></p>
+    <div id="explanation" hidden><h3>Forecast influences</h3><div id="feature-list"></div><p class="micro">Approximate Shapley contributions; not causal effects.</p></div>
+    <div class="decision-buttons"><button class="secondary" id="plan">Calculate plan</button><button class="primary" id="use-plan" disabled>Use recommendation</button></div>
+    <details class="settings"><summary>Schedule &amp; comfort settings</summary>
+      <label class="field">Schedule source<select id="schedule-source"><option value="auto">Configured timetable / demo</option><option value="manual">Enter manually</option></select></label>
+      <fieldset id="manual-schedule" disabled><label class="check"><input id="lecture-active" type="checkbox"> Lecture active now</label><label class="field">Minutes to next lecture<input id="minutes" type="number" min="0" max="525600" placeholder="Unknown"></label><label class="check"><input id="holiday" type="checkbox"> Holiday</label><label class="check"><input id="known" type="checkbox"> Next 60 minutes of timetable verified</label></fieldset>
+      <label class="field">Comfort target<select id="target"><option>23</option><option selected>24</option><option>25</option><option>26</option><option>27</option></select></label>
+      <label class="check"><input id="vacancy" type="checkbox"> Room vacancy personally confirmed</label><label class="check"><input id="override" type="checkbox"> Manual override / suspend advice</label><label class="check"><input id="explain" type="checkbox"> Include forecast explanation (slower)</label>
+      <p class="micro">PIR silence is not proof of vacancy. All decisions are advisory.</p>
+    </details>
+  </article>
+</div>
+</section>
+<section id="automation" class="page" hidden>
+  <article class="card auto-hero">
+    <div class="card-head">
+      <div>
+        <div class="eyebrow">Design preview · UI only</div>
+        <h2>Autonomous climate control</h2>
+      </div>
+      <span class="pill warn" id="auto-status-pill">Preview · Off</span>
+    </div>
+    <div class="notice auto-banner" id="auto-banner" role="status">
+      Design preview only — backend auto-scheduler is not connected yet. Changing settings here will <strong>not</strong> send commands to your AC.
+    </div>
+    <div class="auto-control-bar">
+      <div class="auto-mode-group">
+        <span class="auto-label">Automation mode</span>
+        <div class="segmented" role="group" aria-label="Automation mode">
+          <button type="button" class="seg selected" data-auto-mode="off" aria-pressed="true">Off</button>
+          <button type="button" class="seg" data-auto-mode="dry_run" aria-pressed="false">Dry-run</button>
+          <button type="button" class="seg" data-auto-mode="live" aria-pressed="false">Live Auto</button>
+        </div>
+      </div>
+      <div class="auto-hero-actions">
+        <span class="pill" id="auto-next-eval">Loop: idle</span>
+        <button type="button" id="auto-estop" class="danger-btn">Emergency stop</button>
+      </div>
+    </div>
+    <div class="auto-summary-strip">
+      <div><span>Current rule</span><strong id="auto-summary-policy">AI predictive</strong></div>
+      <div><span>Evaluation cycle</span><strong id="auto-summary-interval">Every 3 min</strong></div>
+      <div><span>Target setpoint</span><strong id="auto-summary-target">24°C</strong></div>
+      <div><span>Last decision</span><strong id="auto-summary-last">None (preview)</strong></div>
+    </div>
+  </article>
+
+  <div class="automation-grid">
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <div class="eyebrow">Control strategy</div>
+          <h2>Temperature policy</h2>
+        </div>
+        <span class="pill good">Draft</span>
+      </div>
+      <label class="field">Policy mode
+        <select id="auto-policy">
+          <option value="predictive" selected>AI Predictive (comfort band + timetable pre-cool)</option>
+          <option value="ladder">Simple Temperature Ladder (sensor rules only)</option>
+        </select>
+      </label>
+
+      <div id="auto-predictive-panel" class="auto-subpanel">
+        <div class="auto-field-grid">
+          <label class="field">Target setpoint (°C)
+            <select id="auto-target">
+              <option value="22">22°C</option>
+              <option value="23">23°C</option>
+              <option value="24" selected>24°C</option>
+              <option value="25">25°C</option>
+              <option value="26">26°C</option>
+            </select>
+          </label>
+          <label class="field">Turn ON above (°C)
+            <input id="auto-on-above" type="number" min="20" max="32" step="0.5" value="26">
+          </label>
+          <label class="field">Turn OFF below (°C)
+            <input id="auto-off-below" type="number" min="18" max="28" step="0.5" value="23">
+          </label>
+          <label class="field">Pre-cool lead (min)
+            <input id="auto-precool" type="number" min="0" max="90" step="5" value="30">
+          </label>
+        </div>
+      </div>
+
+      <div id="auto-ladder-panel" class="auto-subpanel" hidden>
+        <div class="ladder-list">
+          <div class="ladder-row"><span>Room &gt; 28°C</span><strong>ON · 22°C</strong></div>
+          <div class="ladder-row"><span>Room 26–28°C</span><strong>ON · 24°C</strong></div>
+          <div class="ladder-row"><span>Room 24–26°C</span><strong>ON · 25°C</strong></div>
+          <div class="ladder-row"><span>Room &lt; 24°C</span><strong>OFF</strong></div>
+        </div>
+        <p class="micro">Illustrative step rule preview. Editable thresholds will connect when backend automation is enabled.</p>
+      </div>
+
+      <label class="field">Automatic turn-OFF condition
+        <select id="auto-off-rule">
+          <option value="vacancy_pir" selected>Verified vacancy + quiet PIR (15 min)</option>
+          <option value="schedule_pir">No active/upcoming lecture + quiet PIR (15 min)</option>
+          <option value="schedule_end">End of scheduled lecture only</option>
+          <option value="manual_only">Never auto-OFF (manual only)</option>
+        </select>
+      </label>
+
+      <div class="decision-buttons">
+        <button type="button" id="auto-save" class="primary">Save draft policy</button>
+        <button type="button" id="auto-reset" class="secondary">Reset defaults</button>
+      </div>
+      <p class="micro" id="auto-save-status" role="status">Draft changes stay in this browser tab only.</p>
+    </article>
+
+    <article class="card">
+      <div class="card-head">
+        <div>
+          <div class="eyebrow">Protection limits</div>
+          <h2>Safety guards &amp; loop</h2>
+        </div>
+        <span class="pill">Fail-safe</span>
+      </div>
+      <div class="auto-field-grid">
+        <label class="field">Evaluation interval
+          <select id="auto-interval">
+            <option value="1">Every 1 min</option>
+            <option value="3" selected>Every 3 min</option>
+            <option value="5">Every 5 min</option>
+            <option value="10">Every 10 min</option>
+          </select>
+        </label>
+        <label class="field">Manual hold (min)
+          <input id="auto-manual-hold" type="number" min="5" max="120" value="20">
+        </label>
+        <label class="field">Min OFF dwell (min)
+          <input id="auto-min-off" type="number" min="3" max="60" value="10">
+        </label>
+        <label class="field">Min ON dwell (min)
+          <input id="auto-min-on" type="number" min="5" max="60" value="15">
+        </label>
+      </div>
+      <label class="field">Setpoint hold (min)
+        <input id="auto-setpoint-hold" type="number" min="5" max="60" value="15">
+      </label>
+      <div class="guard-checks">
+        <label class="check"><input id="guard-stale" type="checkbox" checked> Pause if sensor data is stale or stuck</label>
+        <label class="check"><input id="guard-unknown" type="checkbox" checked> Pause if reported AC state is unknown</label>
+        <label class="check"><input id="guard-ack" type="checkbox" checked> Require device ACK before retrying</label>
+        <label class="check"><input id="guard-remote" type="checkbox" checked> Respect physical IR remote override</label>
+      </div>
+      <p class="micro">Guards prevent rapid compressor cycling and ensure manual control always overrides automation.</p>
+    </article>
+  </div>
+
+  <article class="card table-card">
+    <div class="card-head">
+      <div>
+        <div class="eyebrow">System prerequisites</div>
+        <h2>Automation readiness</h2>
+      </div>
+      <span class="pill warn" id="auto-ready-pill">Preview</span>
+    </div>
+    <div class="readiness-grid">
+      <div class="readiness-item"><div><b>ESP32 telemetry</b><span>Fresh readings arriving via HTTP</span></div><span class="pill" id="ready-telemetry">Checking</span></div>
+      <div class="readiness-item"><div><b>EMQX MQTT broker</b><span>TLS connection on port 8883</span></div><span class="pill" id="ready-mqtt">Checking</span></div>
+      <div class="readiness-item"><div><b>Control token</b><span>Backend auth token configured</span></div><span class="pill" id="ready-token">Checking</span></div>
+      <div class="readiness-item"><div><b>Auto-scheduler &amp; firmware</b><span>Backend loop + ESP32 <code>source: "auto"</code></span></div><span class="pill warn" id="ready-backend">Not connected</span></div>
+    </div>
+  </article>
+
+  <article class="card table-card">
+    <div class="card-head">
+      <div>
+        <div class="eyebrow">Audit log · Sample layout</div>
+        <h2>Automated decision log</h2>
+      </div>
+      <button type="button" id="auto-clear-log" class="secondary">Clear preview log</button>
+    </div>
+    <p class="muted">Example preview showing how automatic decisions and guard checks will be recorded once the backend scheduler is wired up.</p>
+    <div class="table-scroll">
+      <table>
+        <thead>
+          <tr><th>Time (IST)</th><th>Mode</th><th>Room temp</th><th>Decision</th><th>Target</th><th>Reason / Guard</th></tr>
+        </thead>
+        <tbody id="auto-log-rows"></tbody>
+      </table>
+    </div>
+  </article>
+</section>
+<section id="history" class="page" hidden>
+  <article class="card table-card"><div class="card-head"><div><div class="eyebrow">Sensor log</div><h2>Reading history</h2></div><button id="export" class="secondary">Export CSV ↓</button></div><p id="history-note" class="muted"></p><div class="table-scroll"><table><thead><tr><th>Time (IST)</th><th>Indoor</th><th>Humidity</th><th>Outdoor</th><th>PIR</th><th>AC state</th><th>Setpoint</th></tr></thead><tbody id="sensor-rows"></tbody></table></div></article>
+  <article class="card table-card"><div class="card-head"><div><div class="eyebrow">Manual commands</div><h2>AC acknowledgement history</h2></div><button class="secondary" id="refresh-commands">Refresh</button></div><p class="muted" id="history-command-note">ESP32 acknowledgement does not confirm the physical AC state.</p><div class="table-scroll"><table><thead><tr><th>ID</th><th>Time (IST)</th><th>Desired state</th><th>Delivery</th><th>Device reason</th></tr></thead><tbody id="command-rows"></tbody></table></div></article>
+</section>
+<section id="alerts" class="page" hidden>
+  <div class="card table-card"><div class="card-head"><div><div class="eyebrow">System status</div><h2>Alerts &amp; diagnostics</h2></div><span class="pill" id="alerts-state">Checking</span></div><div id="alert-list" class="alert-list"></div></div>
+  <div class="card table-card"><div class="card-head"><div><div class="eyebrow">Offline model evaluation</div><h2>Model performance</h2></div><span class="pill">Synthetic test split</span></div><div class="metric-grid"><div><span>Live forecast MAE</span><strong id="live-mae">—</strong></div><div><span>Schedule forecast MAE</span><strong id="schedule-mae">—</strong></div><div><span>Schedule forecast R²</span><strong id="r2">—</strong></div><div><span>Thermal model MAE</span><strong id="thermal-mae">—</strong></div><div><span>Fault recall</span><strong id="recall">—</strong></div></div><p class="muted">Evaluation on simulated classroom data, not measured deployment performance. Fault model is experimental and not approved for reliable fault detection. No verified energy savings.</p></div>
+</section>
+<footer><span>ClimateSense · AI &amp; IoT research prototype</span><span id="footer-status">Read-only advisory engine · Manual IR control</span></footer>
+</main>
+<dialog id="confirm"><form id="confirm-form"><div class="eyebrow">Review command</div><h2 id="confirm-title">Apply AC settings?</h2><p id="confirm-summary"></p><label class="field" id="token-field">Control token<input id="token" type="password" autocomplete="off" placeholder="Enter server control token"></label><p id="confirm-note" class="muted"></p><div class="decision-buttons"><button type="button" class="secondary" id="cancel">Cancel</button><button id="confirm-send" class="primary" type="submit">Confirm</button></div><p id="confirm-error" class="error" role="alert"></p></form></dialog>
+</body>
+</html>

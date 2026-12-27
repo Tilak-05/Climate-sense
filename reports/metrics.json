@@ -1,0 +1,161 @@
+{
+  "data_provenance": "Synthetic classroom/AC/fault data; archive weather; not field validation",
+  "sklearn_version": "1.8.0",
+  "step_min": 3,
+  "horizon_min": 60,
+  "source_split_sha256": {
+    "train": "dde69f8d6b8f7b8525eed80c4b07dfb3f776429d9fcc6250aa5df7eebd132260",
+    "validation": "5655cba8b0af0a324b11999bdea6d7ba538a6ac1ce31c9a7c4a5e3f47ed70ab7",
+    "test": "91e2c8a554c1b0d75e9e1632e72eba4d6868272385e55fce5f06415d3c881c4b"
+  },
+  "split_counts": {
+    "train": {
+      "raw": 10560,
+      "forecast_eligible": 10220,
+      "fault_eligible": 10366,
+      "fault_positive_eligible": 422
+    },
+    "validation": {
+      "raw": 2880,
+      "forecast_eligible": 2794,
+      "fault_eligible": 2847,
+      "fault_positive_eligible": 40
+    },
+    "test": {
+      "raw": 2880,
+      "forecast_eligible": 2767,
+      "fault_eligible": 2826,
+      "fault_positive_eligible": 45
+    }
+  },
+  "forecast": {
+    "forecast_live": {
+      "selected_model": "random_forest",
+      "validation": {
+        "persistence": {
+          "mae_c": 1.0135647816750177,
+          "rmse_c": 1.413987037226988,
+          "r2": 0.7525275051830839,
+          "within_1c": 0.6811023622047244
+        },
+        "ridge": {
+          "mae_c": 0.695202502129795,
+          "rmse_c": 1.0400343160047645,
+          "r2": 0.8661151554638432,
+          "within_1c": 0.7988546886184682
+        },
+        "random_forest": {
+          "mae_c": 0.6128287171576533,
+          "rmse_c": 1.0291715068887195,
+          "r2": 0.8688973142980795,
+          "within_1c": 0.8153185397279885
+        },
+        "hist_gradient_boosting": {
+          "mae_c": 0.6826339255867367,
+          "rmse_c": 1.0751377128651418,
+          "r2": 0.8569248294187333,
+          "within_1c": 0.7641374373657838
+        }
+      },
+      "test": {
+        "mae_c": 0.5675151792894404,
+        "rmse_c": 0.9264731483593981,
+        "r2": 0.9267309495256336,
+        "within_1c": 0.835561980484279
+      },
+      "test_persistence": {
+        "mae_c": 1.0173473075533068,
+        "rmse_c": 1.4681266074332826,
+        "r2": 0.816015215286261,
+        "within_1c": 0.6971449222985182
+      },
+      "feature_count": 49
+    },
+    "forecast_schedule": {
+      "selected_model": "random_forest",
+      "validation": {
+        "persistence": {
+          "mae_c": 1.0135647816750177,
+          "rmse_c": 1.413987037226988,
+          "r2": 0.7525275051830839,
+          "within_1c": 0.6811023622047244
+        },
+        "ridge": {
+          "mae_c": 0.683455617865601,
+          "rmse_c": 1.0279077910134422,
+          "r2": 0.8692190776335336,
+          "within_1c": 0.8120973514674302
+        },
+        "random_forest": {
+          "mae_c": 0.5918698139673367,
+          "rmse_c": 1.008030306080389,
+          "r2": 0.8742282050907002,
+          "within_1c": 0.8256979241231209
+        },
+        "hist_gradient_boosting": {
+          "mae_c": 0.6014414539682701,
+          "rmse_c": 0.9606669026602368,
+          "r2": 0.8857695895482182,
+          "within_1c": 0.8289191123836793
+        }
+      },
+      "test": {
+        "mae_c": 0.5557945351299771,
+        "rmse_c": 0.9061514860102462,
+        "r2": 0.9299099283933576,
+        "within_1c": 0.8283339356704011
+      },
+      "test_persistence": {
+        "mae_c": 1.0173473075533068,
+        "rmse_c": 1.4681266074332826,
+        "r2": 0.816015215286261,
+        "within_1c": 0.6971449222985182
+      },
+      "feature_count": 52
+    }
+  },
+  "fault": {
+    "selected_model": "random_forest",
+    "deployment_status": "experimental only; not accepted for fault detection",
+    "threshold_policy": "fixed 0.5 (no threshold tuning on one validation episode)",
+    "validation": {
+      "threshold": 0.5,
+      "accuracy": 0.9733052335792062,
+      "balanced_accuracy": 0.4935874599216245,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "average_precision": 0.08241733288604541,
+      "roc_auc": 0.924848592803705,
+      "tn": 2771,
+      "fp": 36,
+      "fn": 40,
+      "tp": 0,
+      "false_positive_rate": 0.01282508015675098
+    },
+    "test": {
+      "threshold": 0.5,
+      "accuracy": 0.9600141542816703,
+      "balanced_accuracy": 0.48777418194893923,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "average_precision": 0.029370061011713612,
+      "roc_auc": 0.719285628670742,
+      "tn": 2713,
+      "fp": 68,
+      "fn": 45,
+      "tp": 0,
+      "false_positive_rate": 0.02445163610212154
+    },
+    "test_all_normal_accuracy": 0.9840764331210191,
+    "test_fault_types": {
+      "stuck_sensor": 45
+    },
+    "validation_fault_types": {
+      "door_window_open": 40
+    },
+    "feature_count": 45,
+    "score_note": "Uncalibrated classifier score, not a probability of real AC failure"
+  }
+}

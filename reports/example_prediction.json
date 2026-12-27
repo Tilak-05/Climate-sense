@@ -1,0 +1,428 @@
+{
+  "as_of": "2026-12-03T01:00:00+05:30",
+  "forecast_for": "2026-12-03T02:00:00+05:30",
+  "forecast_model": "forecast_schedule",
+  "algorithm": "random_forest",
+  "current_indoor_temperature_c": 21.8,
+  "predicted_indoor_temperature_c": 21.156,
+  "fault": {
+    "algorithm": "random_forest",
+    "score": 0.0,
+    "threshold": 0.5,
+    "experimental_flag": false,
+    "deployment_status": "not validated for fault alerts",
+    "meaning": "Prototype anomaly/fault flag; score is uncalibrated and not a fault diagnosis."
+  },
+  "mode": "advisory_only",
+  "command_sent": false,
+  "provenance": "Synthetic classroom/AC/fault data; archive weather; not field validation",
+  "warning": "Trained on simulated classroom data. The forecast follows historical human AC behavior; it is not a counterfactual estimate of turning AC on or off.",
+  "advisory": "Monitor telemetry and consider the room schedule before making manual AC changes.",
+  "forecast_explanation": {
+    "method": "Monte Carlo interventional Shapley approximation (24 paths; training references)",
+    "unit": "\u00b0C",
+    "reference_score": 25.27841851729212,
+    "prediction": 21.15584459079309,
+    "contributions": [
+      {
+        "feature": "indoor_temperature",
+        "contribution": -2.580229
+      },
+      {
+        "feature": "hour_cos",
+        "contribution": -0.628479
+      },
+      {
+        "feature": "outdoor_temperature_lag_60",
+        "contribution": -0.396891
+      },
+      {
+        "feature": "temp_mean_15",
+        "contribution": -0.282796
+      },
+      {
+        "feature": "indoor_setpoint_gap",
+        "contribution": -0.068386
+      },
+      {
+        "feature": "temp_mean_60",
+        "contribution": -0.062697
+      },
+      {
+        "feature": "temp_mean_30",
+        "contribution": -0.058079
+      },
+      {
+        "feature": "hour_sin",
+        "contribution": 0.029288
+      },
+      {
+        "feature": "temp_lag_3",
+        "contribution": -0.023984
+      },
+      {
+        "feature": "motion_fraction_60",
+        "contribution": -0.022788
+      },
+      {
+        "feature": "ac_power_fraction_60",
+        "contribution": 0.019407
+      },
+      {
+        "feature": "weekday_sin",
+        "contribution": 0.01665
+      },
+      {
+        "feature": "temp_lag_30",
+        "contribution": -0.016648
+      },
+      {
+        "feature": "is_holiday",
+        "contribution": -0.012696
+      },
+      {
+        "feature": "humidity_mean_30",
+        "contribution": -0.009909
+      },
+      {
+        "feature": "ac_temperature",
+        "contribution": -0.009447
+      },
+      {
+        "feature": "temp_lag_60",
+        "contribution": 0.009329
+      },
+      {
+        "feature": "indoor_outdoor_gap_lagged",
+        "contribution": -0.008893
+      },
+      {
+        "feature": "temp_std_30",
+        "contribution": 0.007093
+      },
+      {
+        "feature": "humidity_lag_15",
+        "contribution": -0.005601
+      },
+      {
+        "feature": "humidity_std_30",
+        "contribution": -0.004767
+      },
+      {
+        "feature": "humidity_lag_3",
+        "contribution": -0.004471
+      },
+      {
+        "feature": "temp_change_30",
+        "contribution": -0.003677
+      },
+      {
+        "feature": "temp_range_30",
+        "contribution": 0.003622
+      },
+      {
+        "feature": "weekday_cos",
+        "contribution": -0.003561
+      },
+      {
+        "feature": "temp_std_60",
+        "contribution": -0.003125
+      },
+      {
+        "feature": "temp_range_60",
+        "contribution": 0.003021
+      },
+      {
+        "feature": "humidity_range_30",
+        "contribution": 0.002943
+      },
+      {
+        "feature": "temp_change_15",
+        "contribution": -0.002763
+      },
+      {
+        "feature": "humidity_mean_15",
+        "contribution": -0.002723
+      },
+      {
+        "feature": "humidity_lag_30",
+        "contribution": -0.002603
+      },
+      {
+        "feature": "humidity_std_15",
+        "contribution": 0.002451
+      },
+      {
+        "feature": "humidity_change_15",
+        "contribution": 0.00203
+      },
+      {
+        "feature": "humidity_change_30",
+        "contribution": 0.001712
+      },
+      {
+        "feature": "indoor_humidity",
+        "contribution": -0.001637
+      },
+      {
+        "feature": "humidity_std_60",
+        "contribution": -0.001559
+      },
+      {
+        "feature": "humidity_range_15",
+        "contribution": -0.001235
+      },
+      {
+        "feature": "temp_std_15",
+        "contribution": -0.001109
+      },
+      {
+        "feature": "motion_fraction_15",
+        "contribution": 0.001033
+      },
+      {
+        "feature": "humidity_range_60",
+        "contribution": 0.000944
+      },
+      {
+        "feature": "humidity_lag_60",
+        "contribution": -0.000917
+      },
+      {
+        "feature": "minutes_to_next_lecture",
+        "contribution": -0.000892
+      },
+      {
+        "feature": "motion_fraction_30",
+        "contribution": 0.000471
+      },
+      {
+        "feature": "temp_range_15",
+        "contribution": 0.00041
+      },
+      {
+        "feature": "humidity_mean_60",
+        "contribution": 0.000398
+      },
+      {
+        "feature": "temp_lag_15",
+        "contribution": -0.000394
+      },
+      {
+        "feature": "lecture_scheduled",
+        "contribution": -0.00024
+      },
+      {
+        "feature": "dht_coverage_60",
+        "contribution": -0.000179
+      },
+      {
+        "feature": "motion",
+        "contribution": 0.0
+      },
+      {
+        "feature": "ac_power",
+        "contribution": 0.0
+      },
+      {
+        "feature": "ac_power_fraction_15",
+        "contribution": 0.0
+      },
+      {
+        "feature": "ac_power_fraction_30",
+        "contribution": 0.0
+      }
+    ],
+    "warning": "Approximate attribution, not causal explanation; correlated inputs can share influence."
+  },
+  "fault_explanation": {
+    "method": "Monte Carlo interventional Shapley approximation (24 paths; training references)",
+    "unit": "fault score",
+    "reference_score": 0.06915232466178962,
+    "prediction": 0.0,
+    "contributions": [
+      {
+        "feature": "motion_fraction_30",
+        "contribution": -0.014789
+      },
+      {
+        "feature": "motion_fraction_60",
+        "contribution": -0.011323
+      },
+      {
+        "feature": "indoor_temperature",
+        "contribution": -0.009398
+      },
+      {
+        "feature": "temp_mean_30",
+        "contribution": -0.007902
+      },
+      {
+        "feature": "temp_mean_60",
+        "contribution": -0.006586
+      },
+      {
+        "feature": "temp_range_60",
+        "contribution": -0.005686
+      },
+      {
+        "feature": "motion_fraction_15",
+        "contribution": -0.005478
+      },
+      {
+        "feature": "ac_power_fraction_60",
+        "contribution": -0.003223
+      },
+      {
+        "feature": "temp_lag_60",
+        "contribution": -0.003026
+      },
+      {
+        "feature": "temp_mean_15",
+        "contribution": -0.002989
+      },
+      {
+        "feature": "temp_lag_3",
+        "contribution": -0.002859
+      },
+      {
+        "feature": "humidity_lag_60",
+        "contribution": 0.002808
+      },
+      {
+        "feature": "indoor_outdoor_gap_lagged",
+        "contribution": 0.002461
+      },
+      {
+        "feature": "temp_std_30",
+        "contribution": 0.002077
+      },
+      {
+        "feature": "temp_lag_15",
+        "contribution": -0.002046
+      },
+      {
+        "feature": "temp_lag_30",
+        "contribution": -0.002037
+      },
+      {
+        "feature": "humidity_lag_15",
+        "contribution": 0.001984
+      },
+      {
+        "feature": "humidity_mean_30",
+        "contribution": 0.001773
+      },
+      {
+        "feature": "temp_std_60",
+        "contribution": -0.001748
+      },
+      {
+        "feature": "indoor_humidity",
+        "contribution": -0.00163
+      },
+      {
+        "feature": "outdoor_temperature_lag_60",
+        "contribution": 0.00143
+      },
+      {
+        "feature": "humidity_mean_15",
+        "contribution": 0.001421
+      },
+      {
+        "feature": "humidity_lag_30",
+        "contribution": 0.001316
+      },
+      {
+        "feature": "ac_power_fraction_15",
+        "contribution": -0.001108
+      },
+      {
+        "feature": "humidity_range_30",
+        "contribution": -0.000877
+      },
+      {
+        "feature": "ac_power_fraction_30",
+        "contribution": -0.000795
+      },
+      {
+        "feature": "temp_range_30",
+        "contribution": 0.000777
+      },
+      {
+        "feature": "humidity_std_60",
+        "contribution": -0.000589
+      },
+      {
+        "feature": "humidity_change_30",
+        "contribution": 0.000505
+      },
+      {
+        "feature": "ac_power",
+        "contribution": 0.000463
+      },
+      {
+        "feature": "temp_change_15",
+        "contribution": 0.000449
+      },
+      {
+        "feature": "humidity_lag_3",
+        "contribution": -0.000431
+      },
+      {
+        "feature": "humidity_std_30",
+        "contribution": -0.000421
+      },
+      {
+        "feature": "humidity_range_60",
+        "contribution": -0.000419
+      },
+      {
+        "feature": "humidity_range_15",
+        "contribution": -0.000394
+      },
+      {
+        "feature": "indoor_setpoint_gap",
+        "contribution": -0.000391
+      },
+      {
+        "feature": "ac_temperature",
+        "contribution": -0.000339
+      },
+      {
+        "feature": "temp_std_15",
+        "contribution": -0.000281
+      },
+      {
+        "feature": "humidity_change_15",
+        "contribution": -0.00021
+      },
+      {
+        "feature": "humidity_mean_60",
+        "contribution": 0.000201
+      },
+      {
+        "feature": "temp_change_30",
+        "contribution": 0.000169
+      },
+      {
+        "feature": "motion",
+        "contribution": -1.4e-05
+      },
+      {
+        "feature": "temp_range_15",
+        "contribution": 0.0
+      },
+      {
+        "feature": "humidity_std_15",
+        "contribution": 0.0
+      },
+      {
+        "feature": "dht_coverage_60",
+        "contribution": 0.0
+      }
+    ],
+    "warning": "Approximate attribution, not causal explanation; correlated inputs can share influence."
+  },
+  "observed_future_temperature_c": 21.2
+}

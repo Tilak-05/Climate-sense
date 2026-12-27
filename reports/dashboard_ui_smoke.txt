@@ -1,0 +1,1 @@
+PASS: demo forecast, recommendation draft, confirmation, no physical command, source state unchanged, stale-live dispatch blocked.

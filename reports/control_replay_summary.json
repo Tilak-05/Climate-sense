@@ -1,0 +1,18 @@
+{
+  "attempts": 288,
+  "valid_decisions": 283,
+  "skipped": {
+    "Latest completed bucket requires valid DHT, motion, AC power and setpoint": 3,
+    "Need >=60 minutes of telemetry, 80% recent DHT coverage and lagged weather": 2
+  },
+  "recommendations": {
+    "KEEP": 229,
+    "REVIEW_FAULT_SIGNAL": 6,
+    "TURN_ON": 17,
+    "HOLD_MANUAL_OVERRIDE": 16,
+    "SET_TEMPERATURE": 12,
+    "REVIEW_SENSOR": 3
+  },
+  "commands_sent": 0,
+  "disclaimer": "Historical replay only: actual historical AC behavior remains unchanged. No closed-loop validation or energy/comfort improvement claim. Vacancy was never explicitly confirmed."
+}

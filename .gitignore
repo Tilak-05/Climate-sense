@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+
+# Secrets & local config
+.env
+.env.*
+secrets.h
+config/timetable.json
+
+# Live database & backups
+sensor_data.db
+sensor_data.db-shm
+sensor_data.db-wal
+*.bak
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
